@@ -1,0 +1,8 @@
+{
+  "code": 200,
+  "message": "登录成功",
+  "data": {
+    "token": "mock_token_xyz123456",
+    "username": "Flutter初学者"
+  }
+}
